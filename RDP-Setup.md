@@ -13,3 +13,8 @@
 2. Type **mstsc**
 3. Enter the server IP address and click connect
 4. Login using a server administrative user
+
+### Connecting From OSX
+OSX does not come preinstalled with a RDP client, you will need to install one yourself and follow its instructions for connection.
+
+**Microsoft Remote Desktop** is a good option and can be found on the Mac App Store.
