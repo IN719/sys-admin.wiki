@@ -1,4 +1,4 @@
-`
+```
 #
 # Windows PowerShell script for AD DS Deployment
 #
@@ -16,4 +16,4 @@ Install-ADDSForest `
 -NoRebootOnCompletion:$false `
 -SysvolPath "C:\Windows\SYSVOL" `
 -Force:$true
-`
+```
